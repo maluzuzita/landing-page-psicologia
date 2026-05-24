@@ -1,506 +1,668 @@
 :root {
-    --cor-principal: #475d41;
-    --cor-secundaria: #8b9170;
-    --cor-adendo: #eedb90;
-    --cor-botao: #cd92b5;
-    --background: #faf5f0;
+  --cor-principal: #475d41;
+  --cor-secundaria: #8b9170;
+  --cor-adendo: #eedb90;
+  --cor-botao: #cd92b5;
+  --background: #faf5f0;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
 }
 
 /* ________ Estilos Globais ________ */
 body {
-    background-color: var(--background);
-    color: var(--cor-principal);
-    line-height: 1.6;
+  background-color: var(--background);
+  color: var(--cor-principal);
+  line-height: 1.6;
 }
 
 .logotipo_PsicOn {
-    height: 12vh;
-    margin-left: 2vw;
+  height: 12vh;
+  margin-left: 2vw;
 }
 
 .slogan_PsycOn {
-    height: 8vh;
-    margin-right: 2vw;
+  height: 8vh;
+  margin-right: 2vw;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 /* ________ Header ________ */
 header {
-    background-color: var(--cor-principal);
-    padding: 30px 0;
-    text-align: center;
-    display: flex;
-    justify-content:space-between;
-    align-items: center;
-    gap: 20px;
-    flex-wrap: wrap;
+  background-color: var(--cor-principal);
+  padding: 30px 0;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 header img {
-    height: 100px;
-    width: auto;
+  height: 100px;
+  width: auto;
 }
 
 /* ________ Navbar ________ */
 .navbar {
-    background-color: var(--cor-secundaria) !important;
-    padding: 20px 0;
+  background-color: var(--cor-secundaria) !important;
+  padding: 20px 0;
 }
 
 .navbar-nav .nav-link {
-    color: var(--background) !important;
-    font-weight: 500;
-    margin: 0 15px;
-    transition: all 0.3s ease;
-    padding: 10px 0;
+  color: var(--background) !important;
+  margin-right: 1.5vw;
+  transition: all 0.3s ease;
+  padding: 2vh 0;
 }
 
 .navbar-nav .nav-link:hover {
-    color: var(--cor-adendo) !important; 
-    font-weight: bold;
-    transition: all 0.3s ease;
+  color: var(--cor-adendo) !important;
+  transition: all 0.3s ease;
 }
 
 .navbar-toggler {
-    background-color: transparent !important;
-    border: 2px solid var(--cor-adendo) !important;
-    padding: 8px 12px !important;
+  background-color: transparent !important;
+  padding: 8px 12px !important;
 }
 
 .navbar-toggler:focus {
-    outline: none;
-    box-shadow: 0 0 0 0.25rem rgba(205, 146, 181, 0.25) !important;
+  outline: none;
 }
 
 .navbar-toggler-icon {
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23475d41' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23475d41' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
 }
 
 /* ________ Botões ________ */
-button, .btn {
-    background-color: var(--cor-botao) !important;
-    color: white !important;
-    border: none !important;
-    padding: 12px 40px !important;
-    border-radius: 8px !important;
-    font-weight: 600 !important;
-    transition: all 0.3s ease !important;
-    cursor: pointer !important;
+.btn {
+  background-color: var(--cor-botao) !important;
+  color: var(--background) !important;
+  border: none !important;
+  padding: 12px 40px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+  width: 100%;
 }
 
-button:hover, .btn:hover {
-    transform: scale(1.025);
-    box-shadow: 1px 2px 4px rgba(205, 146, 181, 0.3);
+button:hover,
+.btn:hover {
+  transform: scale(1.025);
+  box-shadow: 1px 2px 4px rgba(205, 146, 181, 0.3);
 }
 
 /* ________ Hero ________ */
 .hero {
-    width: 100%;
-    overflow: hidden;
+  width: 100%;
+  overflow: hidden;
 }
 
 .hero img {
-    width: 100%;
-    height: auto;
-    display: block;
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: pointer;
 }
 
 .container-fluid {
-background-color: var(--cor-secundaria);
+  background-color: var(--cor-secundaria);
 }
 
 /* ________ Estilo das sessões ________ */
 .section {
-    padding: 60px 20px;
+  padding: 60px 20px;
 }
 
 .section-title {
-    text-align: center;
-    margin-bottom: 40px;
+  text-align: center;
+  margin-bottom: 40px;
 }
 
 .section-title img {
-    max-width: 400px;
-    width: 100%;
-    height: auto;
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+}
+
+.titulo_localPresencialEspecialista {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.titulo_localPresencialEspecialista img {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+}
+
+.titulo_LocaisEEspecialistas {
+  font-size: 1.1rem;
+  color: var(--background);
+  margin-top: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .section-title p {
-    font-size: 16px;
-    color: var(--cor-principal);
-    margin-top: 20px;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
+  font-size: 1.1rem;
+  color: var(--cor-principal);
+  margin-top: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* ________ Sessão "Quem Somos?" ________ */
 .quem-somos {
-    background-color: var(--background);
+  background-color: var(--background);
 }
 
 .quem-somos-content {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+.CVV-content {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  margin-top: 20px;
+  margin-bottom: 30px;
 }
 
 .quem-somos-text {
-    flex: 1;
+  flex: 1;
+}
+
+.CVV-text {
+  flex: 1;
 }
 
 .quem-somos-text p {
-    font-size: 16px;
-    color: var(--cor-principal);
-    margin-bottom: 20px;
-    text-align: justify;
+  font-size: 1.1rem;
+  color: var(--cor-principal);
+  margin-bottom: 20px;
+  text-align: justify;
 }
 
 .locais-presenciais {
-    background-color: var(--cor-principal);
+  background-color: var(--cor-principal);
 }
 
 .quem-somos-img {
-    flex: 1;
+  flex: 1;
+}
+
+.CVV-img {
+  flex: 1;
+}
+
+.cvv-link {
+    font-weight: 600;
+    color: var(--cor-botao);
+    transition: all 0.3s ease;
+}
+
+.CVV-img img {
+  width: 60vw;
+  height: auto;
+  border-radius: 12px;
 }
 
 .titulo_QuemSomosNos {
-    height: 17vh;
-    margin-bottom: 5vh;
+  height: 17vh;
+  margin-bottom: 5vh;
+}
+
+.titulo_CVV {
+  height: 17vh;
+  margin-bottom: 5vh;
 }
 
 .quem-somos-img img {
-    width: 100%;
-    height: auto;
-    border-radius: 12px;
-    box-shadow: 0 8px 24px rgba(71, 93, 65, 0.15);
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
 }
 
 /* ________ Sessão "Como funciona?" ________ */
 .como-funciona {
-background-color: var(--cor-principal);
-    color: white;
-    padding: 80px 20px;
+  background-color: var(--cor-principal);
+  color: var(--background);
+  padding: 80px 20px;
 }
 
 .como-funciona .section-title {
-    color: white;
+  color: var(--background);
 }
 
 .como-funciona .section-title p {
-    color: white;
+  color: var(--background);
 }
 
 .cards-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
-    margin: 40px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin: 40px 0;
 }
 
 .card-item {
-    background-color: var(--cor-secundaria);
-    padding: 40px 30px;
-    border-radius: 12px;
-    text-align: center;
-    transition: all 0.3s ease;
+  background-color: var(--cor-secundaria);
+  padding: 40px 30px;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
 }
 
 .card-item:hover {
-    transform: translateY(-10px);
+  transform: translateY(-10px);
 }
 
 .card-item h2 {
-    font-size: 48px;
-    color: var(--background);
-    font-weight: 700;
-    margin-bottom: 15px;
+  font-size: 3.5rem;
+  color: var(--background);
+  font-weight: 700;
+  margin-bottom: 7vh;
 }
 
 .card-item h3 {
-    font-size: 24px;
-    color: white;
-    margin-bottom: 15px;
+  font-size: 1.7rem;
+  color: var(--background);
+  margin-bottom: 2vh;
 }
 
 .card-item p {
-    font-size: 14px;
-    color: rgba(255, 255, 255, 0.9);
-    line-height: 1.6;
+  font-size: 1.1rem;
+  color: var(--background);
+  line-height: 1.6;
 }
 
 /* _______ Sessão "Áreas de atuação" _______ */
 .areas-atuacao {
-    padding: 60px 20px;
+  padding: 60px 20px;
+  gap: 100px;
+  background-color: var(--background);
 }
 
 .areas-content {
-    display: grid;
-    grid-template-columns: minmax(260px, 1fr) minmax(300px, 1.2fr);
-    gap: 40px;
-    align-items: start;
-    margin-top: 40px;
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(300px, 1.2fr);
+  gap: 40px;
+  align-items: start;
+  margin-top: 40px;
 }
 
 .areas-accordion {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .areas-copy {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
 }
 
 .areas-copy .section-title {
-    text-align: left;
-    margin-bottom: 0;
+  text-align: left;
+  margin-bottom: 0;
 }
 
 .areas-copy .section-title p {
-    margin: 0;
-    max-width: 100%;
+  margin: 0;
+  max-width: 100%;
 }
 
 .areas-copy p {
-    font-size: 16px;
-    line-height: 1.8;
-    color: var(--cor-principal);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--cor-principal);
 }
 
 .areas-copy .btn {
-    width: fit-content;
-    padding: 14px 36px !important;
+  width: fit-content;
+  padding: 14px 36px !important;
 }
 
 .accordion-flush .accordion-button {
-    background-color: transparent;
-    border: none;
-    color: var(--cor-principal);
-    padding-left: 0;
-    padding-right: 0;
-    font-size: 16px;
-    font-weight: 600;
-    position: relative;
+  background-color: var(--background);
+  border: none;
+  color: var(--cor-principal);
+  padding-left: 0;
+  padding-right: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  position: relative;
 }
 
 .accordion-flush .accordion-button::after {
-    background-image: none !important;
-    content: "+";
-    color: var(--cor-botao);
-    font-size: 22px;
-    font-weight: 700;
-    width: auto;
-    right: 0;
-    left: auto;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
+  background-image: none !important;
+  content: "+";
+  font-size: 1.5rem;
+  font-weight: 700;
+  width: auto;
+  right: 0;
+  left: auto;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .accordion-flush .accordion-button:not(.collapsed)::after {
-    content: "–";
+  content: "–";
 }
 
 .accordion-flush .accordion-item {
-    border: none;
-    border-bottom: 1px solid rgba(71, 93, 65, 0.18);
-    padding-bottom: 12px;
+  border: none;
+  border-bottom: 2px solid var(--cor-botao);
+  padding-bottom: 1.5vh;
 }
 
 .accordion-flush .accordion-item:last-child {
-    border-bottom: none;
+  border-bottom: none;
 }
 
 .accordion-body {
-    color: var(--cor-principal);
-    font-size: 14px;
-    line-height: 1.8;
-    padding-left: 0;
-    padding-top: 16px;
-    padding-bottom: 16px;
+  color: var(--cor-principal);
+  font-size: 14px;
+  line-height: 1.8;
+  padding-left: 0;
+  padding-top: 1vh;
+  padding-bottom: 1vh;
 }
 
 .accordion-button:focus {
-    border-color: transparent;
-    box-shadow: none;
+  border-color: var(--cor-botao);
+  box-shadow: none;
 }
 
 .accordion-button:hover {
-    background-color: rgba(205, 146, 181, 0.06);
+  background-color: rgba(205, 146, 181, 0.06);
 }
 
 @media (max-width: 992px) {
-    .areas-content {
-        grid-template-columns: 1fr;
-    }
+  .areas-content {
+    grid-template-columns: 1fr;
+  }
 
-    .areas-copy {
-        padding-top: 20px;
-    }
+  .areas-copy {
+    padding-top: 20px;
+  }
 }
 
 /* _______ Sessão "Locais presenciais" _______ */
 .locais-presenciais {
-    background-color: var(--cor-principal);
-    padding: 60px 20px;
+  background-color: var(--cor-principal);
+  padding: 5vw;
 }
 
 .carousel {
-    margin: 40px 0;
+  border: 4px solid var(--background);
 }
 
 .carousel-item img {
-    width: 100%;
-    height: auto;
-    border-radius: 12px;
+  width: 100%;
+  height: auto;
 }
 
-.carousel-control-prev-icon,
+/* .carousel-control-prev-icon,
 .carousel-control-next-icon {
     filter: invert(1);
-}
+} */
 
 /* _______ Sessão Forms _______ */
 .form-section {
-    padding: 40px 0;
-    margin-top: 40px;
+  margin-top: 8vh;
 }
 
 .form-section label {
-    color: var(--background);
+  color: var(--background);
 }
 
 .form-section strong {
-    color: var(--background);
-    font-size: 18px;
-    display: block;
-    margin-bottom: 30px;
-    text-align: center;
+  color: var(--background);
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 6vh;
+  text-align: center;
 }
 
 .form-control {
-    border: 2px solid var(--cor-secundaria);
-    border-radius: 8px;
-    padding: 12px 15px;
-    color: var(--cor-principal);
-    font-size: 14px;
-    transition: all 0.3s ease;
+  border: 2px solid var(--cor-secundaria);
+  border-radius: 8px;
+  padding: 12px 15px;
+  color: var(--cor-principal);
+  font-size: 1rem;
+  transition: all 0.3s ease;
 }
 
 .form-control:focus {
-    border-color: var(--cor-botao);
-    box-shadow: 0 0 0 0.2rem rgba(205, 146, 181, 0.25);
-    color: var(--cor-principal);
+  border-color: var(--cor-botao);
+  box-shadow: 0 0 0 0.2rem rgba(205, 146, 181, 0.25);
+  color: var(--cor-principal);
 }
 
 .form-label {
-    color: var(--cor-principal);
-    font-weight: 600;
-    margin-bottom: 8px;
+  color: var(--cor-principal);
+  font-weight: 600;
+  margin-bottom: 8px;
 }
 
 /* _______ Sessão dos Extras _______ */
 .section-extra,
 .section-cvv,
 .carousel-carousel-inner {
-    margin-top: 9vh;
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 }
 
-.section-extra img,
+.section-cvv {
+    background-color: var(--background);
+    padding: 1vw;
+}
+
+.section-extra img {
+  margin-top: 10vh;
+  width: 82vw;
+  background-color: var(--cor-adendo);
+}
+
+.texto-carrossel {
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
 .section-cvv img {
-    width: 100%;
-    height: auto;
-    display: block;
+  width: 35vw;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  display: flex;
 }
 
 /* _______ Footer _______ */
 footer {
-    background-color: var(--cor-principal);
-    color: white;
-    text-align: center;
-    padding: 30px 20px;
-    margin-top: 60px;
-    font-size: 14px;
+  background-color: var(--cor-principal);
+  color: var(--background);
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 1rem;
 }
 
 footer strong {
-    font-weight: 700;
+  font-weight: 700;
 }
 
 /* _______ Responsividade _______ */
 @media (max-width: 768px) {
-    .quem-somos-content {
-        flex-direction: column;
-    }
+  .quem-somos-content {
+    flex-direction: column;
+  }
 
-    .areas-content {
-        grid-template-columns: 1fr;
-    }
+  .areas-content {
+    grid-template-columns: 1fr;
+  }
 
-    header {
-        flex-direction: column;
-        padding: 20px 0;
-    }
+  header {
+    flex-direction: column;
+    padding: 20px 0;
+  }
 
-    header img {
-        height: 80px;
-    }
+  header img {
+    height: 80px;
+  }
 
-    .card-item h2 {
-        font-size: 36px;
-    }
+  .card-item h2 {
+    font-size: 36px;
+  }
 
-    .navbar-nav .nav-link {
-        margin: 10px 0;
-    }
+  .navbar-nav .nav-link {
+    margin: 10px 0;
+  }
 
-    .carousel-indicators {
-        bottom: 15px;
-    }
+  .carousel-indicators {
+    bottom: 15px;
+  }
 
-    .como-funciona {
-        padding: 60px 20px;
-    }
+  .como-funciona {
+    padding: 60px 20px;
+  }
 }
 
 @media (max-width: 576px) {
-    .section {
-        padding: 40px 15px;
-    }
+  .section {
+    padding: 40px 15px;
+  }
 
-    .quem-somos-text p,
-    .areas-atuacao p {
-        font-size: 14px;
-    }
+  .quem-somos-text p,
+  .areas-atuacao p {
+    font-size: 14px;
+  }
 
-    .card-item {
-        padding: 30px 20px;
-    }
+  .card-item {
+    padding: 30px 20px;
+  }
 
-    .card-item h3 {
-        font-size: 18px;
-    }
+  .card-item h3 {
+    font-size: 18px;
+  }
 
-    button, .btn {
-        padding: 10px 30px !important;
-        font-size: 14px !important;
-    }
+  button,
+  .btn {
+    padding: 10px 30px !important;
+    font-size: 14px !important;
+  }
+}
+
+/* _______ Navbar _______ */
+
+nav.navbar,
+nav.navbar .container-fluid {
+  background-color: var(--cor-secundaria) !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.navbar,
+.navbar-collapse,
+.navbar-nav,
+.navbar-toggler {
+  border: none !important;
+  box-shadow: none !important;
+  margin: 0;
+}
+
+nav.navbar {
+  width: 100%;
+  position: sticky !important;
+  top: 0;
+  z-index: 1100;
+}
+
+nav.navbar .container-fluid {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 1.5rem;
+}
+
+.navbar-collapse {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.modal {
+  z-index: 1200 !important;
+}
+
+.modal-backdrop {
+  z-index: 1190 !important;
+}
+
+.navbar-nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1.5vw;
+}
+
+.navbar-nav .nav-link {
+  margin: 0 !important;
+  padding: 2vh 0 !important;
+  text-align: center;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* _______ Accordion _______ */
+.accordion-flush .accordion-item,
+.accordion-flush .accordion-button,
+.accordion-flush .accordion-body,
+.accordion-flush .accordion-collapse {
+  background-color: var(--background) !important;
+  color: var(--cor-principal) !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.accordion-flush .accordion-item {
+  border-bottom: 2px solid var(--cor-botao);
+  padding-bottom: 0;
+  margin: 0;
+}
+
+.accordion-flush .accordion-button {
+  width: 100%;
+  background-clip: padding-box;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.accordion-flush .accordion-button::after {
+  right: 0;
+  left: auto;
+}
+
+.accordion-flush .accordion-collapse {
+  background-color: var(--background) !important;
 }
 
