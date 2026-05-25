@@ -173,24 +173,13 @@ button:hover,
 .quem-somos-content {
   display: flex;
   align-items: center;
-  gap: 100px;
-}
-
-.CVV-content {
-  display: flex;
-  align-items: center;
-  gap: 100px;
-  margin-top: 20px;
-  margin-bottom: 30px;
+  gap: 6vw;
 }
 
 .quem-somos-text {
   flex: 1;
 }
 
-.CVV-text {
-  flex: 1;
-}
 
 .quem-somos-text p {
   font-size: 1.1rem;
@@ -207,31 +196,11 @@ button:hover,
   flex: 1;
 }
 
-.CVV-img {
-  flex: 1;
-}
-
-.cvv-link {
-    font-weight: 600;
-    color: var(--cor-botao);
-    transition: all 0.3s ease;
-}
-
-.CVV-img img {
-  width: 60vw;
-  height: auto;
-  border-radius: 12px;
-}
-
 .titulo_QuemSomosNos {
   height: 17vh;
   margin-bottom: 5vh;
 }
 
-.titulo_CVV {
-  height: 17vh;
-  margin-bottom: 5vh;
-}
 
 .quem-somos-img img {
   width: 100%;
@@ -466,21 +435,20 @@ button:hover,
 }
 
 /* _______ Sessão dos Extras _______ */
-.section-extra,
-.section-cvv,
 .carousel-carousel-inner {
   width: 100%;
   height: auto;
 }
 
-.section-cvv {
-    background-color: var(--background);
-    padding: 1vw;
+.section-extra {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .section-extra img {
   margin-top: 10vh;
-  width: 82vw;
+  width: 80vw;
   background-color: var(--cor-adendo);
 }
 
@@ -488,12 +456,53 @@ button:hover,
   text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
 }
 
-.section-cvv img {
-  width: 35vw;
+/* _______ CVV _______ */
+.section-cvv {
+  width: 100%;
   justify-content: center;
   align-items: center;
   height: auto;
   display: flex;
+}
+
+.CVV-content {
+  display: flex;
+  align-items: center;
+  gap: 5vw;
+  margin-top: 10vh;
+  margin-bottom: 8vh;
+}
+
+.CVV-text {
+  flex: 1;
+}
+
+.section-cvv {
+  background-color: var(--background);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.CVV-img {
+  flex: 1;
+}
+
+.cvv-link {
+  font-weight: 600;
+  color: var(--cor-botao);
+  transition: all 0.3s ease;
+}
+
+.CVV-img img {
+  width: 38vw;
+  height: auto;
+  border-radius: 12px;
+}
+
+.titulo_CVV {
+  height: 23vh;
+  margin-bottom: 5vh;
 }
 
 /* _______ Footer _______ */
@@ -604,8 +613,14 @@ nav.navbar .container-fluid {
 }
 
 .navbar-collapse {
-  display: flex !important;
   justify-content: center !important;
+}
+
+/* Mostrar navegação apenas em telas grandes */
+@media (min-width: 992px) {
+  .navbar-collapse {
+    display: flex !important;
+  }
 }
 
 .modal {
@@ -665,4 +680,3 @@ nav.navbar .container-fluid {
 .accordion-flush .accordion-collapse {
   background-color: var(--background) !important;
 }
-
