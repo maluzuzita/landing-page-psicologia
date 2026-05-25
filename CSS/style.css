@@ -463,29 +463,33 @@ button:hover,
   align-items: center;
   height: auto;
   display: flex;
+  background-color: var(--background);
+  padding: 4rem 1rem;
 }
 
 .CVV-content {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 5vw;
-  margin-top: 10vh;
-  margin-bottom: 8vh;
+  gap: 3rem;
+  margin: 0 auto;
+  justify-content: center;
+  max-width: 1140px;
+}
+
+.CVV-text,
+.CVV-img {
+  flex: 1 1 320px;
+  min-width: 0;
 }
 
 .CVV-text {
-  flex: 1;
-}
-
-.section-cvv {
-  background-color: var(--background);
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  max-width: 580px;
 }
 
 .CVV-img {
-  flex: 1;
+  display: flex;
+  justify-content: center;
 }
 
 .cvv-link {
@@ -495,14 +499,63 @@ button:hover,
 }
 
 .CVV-img img {
-  width: 38vw;
+  width: 100%;
+  max-width: 440px;
   height: auto;
   border-radius: 12px;
 }
 
 .titulo_CVV {
-  height: 23vh;
-  margin-bottom: 5vh;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .CVV-content {
+    gap: 2rem;
+  }
+
+  .CVV-img img {
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 768px) {
+  .CVV-content {
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .CVV-text {
+    width: 100%;
+  }
+
+  .CVV-img {
+    width: 100%;
+  }
+
+  .titulo_CVV {
+    margin-bottom: 1.25rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-cvv {
+    padding: 2.5rem 1rem;
+  }
+
+  .CVV-content {
+    gap: 1.25rem;
+  }
+
+  .CVV-text p {
+    font-size: 0.95rem;
+  }
+
+  .CVV-img img {
+    max-width: 100%;
+  }
 }
 
 /* _______ Footer _______ */
